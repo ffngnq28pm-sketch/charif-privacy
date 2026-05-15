@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Politique de confidentialité — Charif</title>
+  <style>
+    :root {
+      --bg: #fafaf7;
+      --text: #1a1a1a;
+      --muted: #555;
+      --accent: #035E3B;
+      --gold: #d4af37;
+      --border: #e5e5e5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      margin: 0;
+      padding: 0;
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 60px 32px 80px;
+    }
+    header {
+      border-bottom: 2px solid var(--gold);
+      padding-bottom: 24px;
+      margin-bottom: 40px;
+    }
+    h1 {
+      font-size: 32px;
+      font-weight: 700;
+      margin: 0 0 8px 0;
+      color: var(--accent);
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 0;
+    }
+    h2 {
+      font-size: 20px;
+      font-weight: 700;
+      margin: 40px 0 12px 0;
+      color: var(--accent);
+    }
+    h2::before {
+      content: "";
+      display: inline-block;
+      width: 4px;
+      height: 18px;
+      background: var(--gold);
+      margin-right: 12px;
+      vertical-align: middle;
+      border-radius: 2px;
+    }
+    p {
+      margin: 0 0 16px 0;
+      color: var(--text);
+    }
+    .lead {
+      font-size: 17px;
+      color: var(--text);
+      background: #fff;
+      border-left: 4px solid var(--gold);
+      padding: 18px 22px;
+      margin: 24px 0;
+      border-radius: 0 6px 6px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    }
+    ul {
+      padding-left: 22px;
+      margin: 0 0 16px 0;
+    }
+    li {
+      margin: 6px 0;
+    }
+    strong { color: var(--accent); }
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-decoration-color: var(--gold);
+      text-underline-offset: 3px;
+    }
+    a:hover { opacity: 0.75; }
+    footer {
+      margin-top: 60px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      text-align: center;
+    }
+    code {
+      background: #f0ede5;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-size: 0.92em;
+      font-family: 'SF Mono', Monaco, Consolas, monospace;
+    }
+    @media (max-width: 600px) {
+      .container { padding: 32px 20px 60px; }
+      h1 { font-size: 26px; }
+      h2 { font-size: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Politique de confidentialité — Charif</h1>
+      <p class="subtitle">Dernière mise à jour : 15 mai 2026</p>
+    </header>
+
+    <p class="lead">
+      <strong>Charif est conçu pour respecter votre vie privée.</strong> Aucune donnée personnelle n'est collectée, transmise ou stockée sur des serveurs distants. Tout reste sur votre appareil, sous votre contrôle.
+    </p>
+
+    <h2>1. Introduction</h2>
+    <p>
+      Charif est une application mobile qui propose un compagnon spirituel quotidien : horaires de prière, direction de la Qibla, hadiths, Coran, 99 Noms d'Allah, calendrier hijri, compteur de tasbih. Cette politique explique comment vos données personnelles sont traitées par Charif — en l'occurrence, comment elles <em>ne sont pas</em> traitées.
+    </p>
+
+    <h2>2. Données collectées</h2>
+    <p>Charif ne collecte <strong>aucune donnée personnelle</strong>. Pas de :</p>
+    <ul>
+      <li>Compte utilisateur, identifiant, ni connexion requise</li>
+      <li>Email, nom, numéro de téléphone, ou autre information de contact</li>
+      <li>Identifiants d'appareil (IDFA, IDFV)</li>
+      <li>Analyses d'utilisation ou statistiques anonymes</li>
+      <li>Cookies, trackers, pixels publicitaires</li>
+      <li>Données comportementales</li>
+    </ul>
+
+    <h2>3. Données stockées localement sur votre appareil</h2>
+    <p>
+      Certaines préférences et progressions sont stockées <strong>uniquement sur votre appareil</strong> via le système de stockage local d'iOS (AsyncStorage). Ces données ne quittent jamais votre téléphone :
+    </p>
+    <ul>
+      <li>Progression dans les quiz et parcours spirituels</li>
+      <li>Favoris (hadiths, sourates, noms d'Allah)</li>
+      <li>Paramètres de l'application (méthode de calcul des prières, notifications, etc.)</li>
+      <li>Compteur de tasbih (dhikr)</li>
+    </ul>
+    <p>
+      Pour supprimer toutes ces données, il suffit de désinstaller l'application.
+    </p>
+
+    <h2>4. Localisation</h2>
+    <p>
+      Charif demande votre position géographique pour deux usages :
+    </p>
+    <ul>
+      <li>Calculer les horaires de prière selon votre fuseau et coordonnées</li>
+      <li>Indiquer la direction de la Qibla vers La Mecque</li>
+    </ul>
+    <p>
+      Votre position est <strong>traitée uniquement localement</strong> sur votre appareil. Elle n'est jamais envoyée à nos serveurs (nous n'avons pas de serveurs), ni à des tiers, ni stockée hors de votre iPhone/iPad.
+    </p>
+    <p>
+      Vous pouvez retirer ou modifier l'accès à la localisation à tout moment dans <code>Réglages iOS → Charif → Position</code>.
+    </p>
+
+    <h2>5. Services tiers</h2>
+    <p>
+      Charif n'utilise <strong>aucun service tiers d'analyse, de tracking ou de publicité</strong>. Pas de Google Analytics, Firebase, Facebook SDK, Mixpanel, Adjust, ni équivalent.
+    </p>
+    <p>
+      Le seul service tiers utilisé est <strong>l'achat in-app via l'App Store d'Apple</strong>, pour gérer les abonnements Charif Premium (mensuel, annuel, ou à vie). Les transactions sont entièrement traitées par Apple, selon sa propre politique de confidentialité : <a href="https://www.apple.com/legal/privacy/fr-ww/" target="_blank">apple.com/legal/privacy</a>
+    </p>
+    <p>
+      Aucune information de paiement n'est traitée, stockée ni vue par Charif.
+    </p>
+
+    <h2>6. Vie privée des enfants</h2>
+    <p>
+      Charif est destiné à tous publics. L'application ne collecte aucune donnée d'aucun utilisateur, quel que soit son âge. Aucune information identifiable n'est conservée par l'éditeur.
+    </p>
+
+    <h2>7. Vos droits</h2>
+    <p>
+      Charif ne possédant aucune donnée vous concernant, il n'y a rien à demander, supprimer, modifier ou exporter de notre côté. Toutes vos données restent sur votre appareil, sous votre contrôle exclusif.
+    </p>
+    <p>
+      Si vous résidez dans l'Union européenne et souhaitez exercer vos droits au titre du RGPD, sachez qu'aucun traitement de données à caractère personnel n'est effectué par Charif au sens du règlement.
+    </p>
+
+    <h2>8. Modifications de cette politique</h2>
+    <p>
+      Cette politique peut être mise à jour pour refléter des changements dans l'application ou la réglementation. La date « Dernière mise à jour » en haut de cette page indiquera la version courante. Les utilisateurs sont invités à consulter cette page périodiquement.
+    </p>
+
+    <h2>9. Contact</h2>
+    <p>
+      Pour toute question concernant cette politique de confidentialité ou l'application Charif, vous pouvez écrire à :
+    </p>
+    <p>
+      <strong>Email</strong> : <a href="mailto:Shadowstepsociety@gmail.com">Shadowstepsociety@gmail.com</a>
+    </p>
+
+    <footer>
+      &copy; 2026 Charif Hachichi. Tous droits réservés.
+    </footer>
+  </div>
+</body>
+</html>
